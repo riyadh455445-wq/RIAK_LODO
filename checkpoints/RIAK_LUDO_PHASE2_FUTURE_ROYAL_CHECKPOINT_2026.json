@@ -1,0 +1,48 @@
+{
+  "checkpointName": "RIAK LUDO — PHASE 2 COMPLETE (FUTURE ROYAL TECHNOLOGY UPGRADE)",
+  "version": "2.2.0",
+  "createdAt": "2026-11-30T08:24:00.000Z",
+  "previousCheckpointsPreserved": [
+    "RIAK_LUDO_MASTER_RULES_CHECKPOINT_2026.json",
+    "RIAK_LUDO_ALGERIAN_ROYAL_CHECKPOINT_2026.json",
+    "RIAK_LUDO_PRE_PHASE2_UPGRADE_2026.json",
+    "RIAK_LUDO_PHASE1_FUTURE_IDENTITY_2026.json"
+  ],
+  "modifiedFiles": [
+    "algerian-royal.css",
+    "algerian-visuals.js",
+    "game.js",
+    "index.html",
+    "package.json",
+    "sw.js",
+    "tests/floating-dice.cjs",
+    "tests/modes-and-mechanics.cjs",
+    "tests/post-audit-checkpoint.cjs",
+    "tests/rules-comprehensive.cjs"
+  ],
+  "implementedFeatures": {
+    "riakFutureIdentityBackdrop": "Carbon-obsidian, royal gold, glowing emerald & brushed silver SVG/CSS geometric backdrop with calmer contrast during matches",
+    "riakFloatingDice": "Autonomous smooth viewport safe-zone roaming on player turns, instant freeze-on-tap (pointerdown), pause/bot-turn dock reset, reduced-motion guard, uniform 6-face RNG fairness",
+    "riakTechnologicalMaze": "90-degree symmetric 104-cell orthogonal serpentine circuit board + four 7-cell armored victory lanes, Techno-Royal Kingdom Citadels, central RIAK CORE citadel, non-playable PCB substrate traces, transient path-lit movement illumination, strict 132 playable .cell DOM parity",
+    "deterministicRankingTestFix": "Mulberry32 seeded PRNG & manual timer queue inside tests/post-audit-checkpoint.cjs harness only (production Math.random untouched), plus match-continuation & 1st-4th ranking verification",
+    "wwwAndServiceWorkerSync": "sw.js bumped to riak-ludo-v17-future-maze and package.json prepare:www updated and synced to www/"
+  },
+  "preservedGuarantees": [
+    "One-Touch piece selection (.piece + .piece-hit-pad pointerdown/pointerup + synthetic click dedup)",
+    "8 SFX Shuffle Bag diversity (zero consecutive repeats + anti-overlap)",
+    "23 exclusive Algerian music tracks preserved in public/assets/aistudio/ + 28 backup tracks untouched in backups/old_music_28/",
+    "All Master Ludo rules (104 track, first-6 auto-release, Hunter's Law freeze/thaw, Royal protection & consumption, Forbidden Six law & penalty, exact finish, 1st-4th ranking)"
+  ],
+  "verifiedSuites": [
+    "tests/rules-comprehensive.cjs",
+    "tests/edge-cases.cjs",
+    "tests/strict-rules-audit.cjs",
+    "tests/post-audit-checkpoint.cjs",
+    "tests/simulation.cjs (1000 matches, 1119815 turns, 0 stuck, 0 violations)",
+    "tests/modes-and-mechanics.cjs (including Section 6 One-Touch tap + .piece-hit-pad)",
+    "tests/profiles-achievements.cjs",
+    "tests/audio-integration.cjs",
+    "tests/floating-dice.cjs",
+    "HTTP 200 live check (37/37 endpoints on port 3000)"
+  ]
+}

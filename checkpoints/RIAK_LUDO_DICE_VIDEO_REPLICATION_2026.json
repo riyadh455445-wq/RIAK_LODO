@@ -1,0 +1,34 @@
+{
+  "checkpointName": "RIAK LUDO — VIDEO REFERENCE DICE MOTION REPLICATION",
+  "version": "2.3.0",
+  "createdAt": "2026-11-30T09:14:00.000Z",
+  "preEditBackup": "backups/dice_video_rep_pre_edit",
+  "referenceVideo": "public/assets/aistudio/____________________________________360P__de31392c.mp4",
+  "modifiedFiles": [
+    "game.js",
+    "algerian-royal.css",
+    "sw.js",
+    "tests/floating-dice.cjs",
+    "tests/audio-integration.cjs"
+  ],
+  "implementedFeatures": {
+    "videoInspiredMultiRicochetFlight": "4 distinct curved Catmull-Rom throw archetypes (video-sweep-ricochet, diagonal-bank-bounce, figure8-cross-throw, curved-spiral-tumble) with non-repeating rotation and full-screen span in portrait & landscape",
+    "parabolicBounceAndSquash": "evalDiceBounce parabolic gravity arcs (launch lift to 1.48x scale + 3 damped tabletop bounce lobes + contact squash + live --dice-lift dynamic floor shadow)",
+    "coupledExactFace3DSpin": "60fps requestAnimationFrame 3-axis Euler spin (2-4 turns X/Y + Z tilt) easing cleanly in lockstep with translational friction and converging exact-to-the-degree onto targetRot[finalN] with zero post-flight snap",
+    "safeLandingContinuity": "pickSafeDiceLanding places #die cleanly inside HUD-free and board-free outer-bands (or piece-free fallback) so consecutive throws launch from the landed position without blocking One-Touch piece taps"
+  },
+  "verifiedSuites": [
+    "tests/floating-dice.cjs (5 consecutive runs passed)",
+    "60fps rAF live frame verification (94 frames, maxLift=1, exact face 4 convergence)",
+    "3D cube face normal math verification across all 6 faces",
+    "tests/modes-and-mechanics.cjs (including Section 6 One-Touch selection)",
+    "tests/rules-comprehensive.cjs",
+    "tests/edge-cases.cjs",
+    "tests/strict-rules-audit.cjs",
+    "tests/profiles-achievements.cjs",
+    "tests/audio-integration.cjs",
+    "tests/post-audit-checkpoint.cjs",
+    "tests/simulation.cjs (1000 matches, 1121117 turns, 0 stuck, 0 violations)",
+    "HTTP 200 live check (37/37 endpoints) & compile_applet + lint_applet"
+  ]
+}

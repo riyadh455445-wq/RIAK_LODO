@@ -1,0 +1,8 @@
+{
+  "createdAt": "2026-11-29T09:14:16.320Z",
+  "hashes": {
+    "game.js": "9d594dba5e9b0a0df0e032bad02d2dd0110d039c58779c046b92d7f9528f0eff",
+    "sw.js": "6aca714cef55f27acf0a0ce7f82569d4ed2b6c305afa2042cfdfa2bcdaca1511",
+    "tests/audio-integration.cjs": "14f1cc7f14c81735ca46045768cbe0c3335da779bf6d06d65ab8ba458b23e7e3"
+  }
+}

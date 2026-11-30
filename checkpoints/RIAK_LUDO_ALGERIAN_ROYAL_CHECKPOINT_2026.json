@@ -1,0 +1,20 @@
+{
+  "checkpointName": "RIAK LUDO — ALGERIAN ROYAL EXPERIENCE CHECKPOINT 2026",
+  "version": "1.4.0",
+  "createdAt": "2026-11-29T08:48:06.958Z",
+  "baseRulesCheckpoint": "RIAK_LUDO_MASTER_RULES_CHECKPOINT_2026",
+  "sensitiveHashesSha256": {
+    "game.js": "a9304995d8c8a4eb3994c2c43bf28cec17d672c9aa6dbc1eb60e592ea0e45977",
+    "index.html": "f048265c2b2701d5f50a8b9250b32f4fc27200f787f17b91795ae57bf47b9733",
+    "sw.js": "994960fc0fb5b1ca330fede2e0428a4da71570a2198a023ae69764aab1d3a13f",
+    "algerian-royal.css": "b26cb6c65982cdb3d4e9c0ede90919eb6ed0bf65e28da6a48223bb1c398bcea5",
+    "algerian-visuals.js": "221672acb94a6448ae71bbd0d3c8d9ae1952602f008bbdcca440571c973453ae",
+    "manifest.webmanifest": "0884c8244d1b1c329742671bb1e6d74375bf490bb8a2da3a55230ccfcd03ee8a",
+    "server.js": "28bc4a4324c9ccfadfff879727b47ad313d94ddff940c95540da31a245b57ae8"
+  },
+  "audioStatus": {
+    "activeAlgerianTracks": 23,
+    "sfxClips": 8,
+    "backupOldTracks": 28
+  }
+}

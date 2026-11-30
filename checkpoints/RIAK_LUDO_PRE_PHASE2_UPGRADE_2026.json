@@ -1,0 +1,19 @@
+{
+  "checkpointName": "RIAK LUDO — PRE PHASE 2 FUTURE UPGRADE",
+  "version": "1.4.1",
+  "createdAt": "2026-11-29T09:30:00.000Z",
+  "baseCheckpoint": "RIAK_LUDO_ALGERIAN_ROYAL_CHECKPOINT_2026",
+  "modifiedFilesPlanned": [
+    "algerian-royal.css",
+    "algerian-visuals.js",
+    "index.html",
+    "game.js",
+    "sw.js"
+  ],
+  "preservedSystems": [
+    "23 exclusive Algerian music tracks",
+    "8 SFX Shuffle Bag system",
+    "One-Touch Selection unified #board pointer handler",
+    "Master Rules + Hunter Law + Royal Protection + Forbidden-6 Penalty"
+  ]
+}

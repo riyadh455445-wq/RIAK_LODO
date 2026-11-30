@@ -1,0 +1,51 @@
+{
+  "checkpoint_id": "RIAK_LUDO_FINAL_ANDROID_BUILD_CHECKPOINT_2026",
+  "phase": "FINAL_ANDROID_APK_BUILD",
+  "status": "READY_FOR_CLOUD_APK_BUILD",
+  "previous_checkpoint": "RIAK_LUDO_DICE_VIDEO_REPLICATION_2026",
+  "pre_edit_backup": "backups/final_android_build_pre_edit",
+  "official_icon_source": "public/assets/aistudio/file_00000000eb3c81f4a396ce6ab08f5bf5_e5891031.png",
+  "app_identity": {
+    "appName": "RIAK LUDO",
+    "fullTitle": "RIAK LUDO – ROYAL EDITION",
+    "applicationId": "com.riak.ludo",
+    "versionName": "1.4.0",
+    "versionCode": 4
+  },
+  "generated_assets": {
+    "web_icons": [
+      "assets/icons/icon-192.png",
+      "assets/icons/icon-512.png",
+      "assets/icons/icon-1024.png"
+    ],
+    "android_mipmap_densities": ["mdpi", "hdpi", "xhdpi", "xxhdpi", "xxxhdpi"],
+    "android_launcher_variants": ["ic_launcher.png", "ic_launcher_round.png", "ic_launcher_foreground.png"],
+    "android_splash_densities": [
+      "drawable/splash.png",
+      "drawable-port-{mdpi,hdpi,xhdpi,xxhdpi,xxxhdpi}/splash.png",
+      "drawable-land-{mdpi,hdpi,xhdpi,xxhdpi,xxxhdpi}/splash.png"
+    ],
+    "removed_capacitor_defaults": [
+      "android/app/src/main/res/drawable-v24/ic_launcher_foreground.xml",
+      "android/app/src/main/res/drawable/ic_launcher_background.xml"
+    ]
+  },
+  "android_fullscreen_and_offline": {
+    "MainActivity": "Immersive sticky system bars via WindowCompat/WindowInsetsControllerCompat + FLAG_KEEP_SCREEN_ON",
+    "styles": ["values/styles.xml", "values-v28/styles.xml", "values-v31/styles.xml", "values/colors.xml"],
+    "synced_webview_assets": "17 core files + 23 Algerian .m4a tracks in android/app/src/main/assets/public/"
+  },
+  "cloud_apk_pipeline": {
+    "workflow": ".github/workflows/build-android-apk.yml",
+    "triggers": ["workflow_dispatch", "push (main/master)"],
+    "artifact": "RIAK_LUDO_ROYAL_EDITION.apk",
+    "local_apk_compilation": "BLOCKED_NO_JDK_OR_ANDROID_SDK_IN_CONTAINER"
+  },
+  "preserved_systems": [
+    "Ludo rules, board geometry (104+28), AI & rankings",
+    "Video-referenced Catmull-Rom 3D dice motion",
+    "One-Touch pointer selection",
+    "8 SFX Shuffle Bag in assets/audio/",
+    "23 Algerian tracks in public/assets/aistudio/"
+  ]
+}

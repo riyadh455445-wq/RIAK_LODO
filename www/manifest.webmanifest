@@ -1,0 +1,32 @@
+{
+  "name": "RIAK LUDO – ROYAL EDITION",
+  "short_name": "RIAK LUDO",
+  "description": "لعبة لودو ملكية فاخرة بأربعة لاعبين على جهاز واحد دون إنترنت",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#04070a",
+  "theme_color": "#04070a",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

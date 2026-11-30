@@ -1,0 +1,19 @@
+{
+  "name": "riak-ludo-royal-edition",
+  "version": "1.4.0",
+  "private": true,
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "echo Web assets ready",
+    "lint": "node --check game.js && node --check server.js",
+    "test": "node tests/rules-comprehensive.cjs && node tests/edge-cases.cjs && node tests/strict-rules-audit.cjs && node tests/simulation.cjs && node tests/modes-and-mechanics.cjs && node tests/profiles-achievements.cjs && node tests/audio-integration.cjs",
+    "prepare:www": "rm -rf www && mkdir -p www/assets www/public/assets/aistudio && cp index.html game.js algerian-royal.css algerian-visuals.js sw.js manifest.webmanifest www/ && cp -r assets/audio assets/icons www/assets/ && cp public/assets/aistudio/*.m4a www/public/assets/aistudio/"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/cli": "^6.2.0",
+    "@capacitor/core": "^6.2.0",
+    "express": "^5.3.0"
+  }
+}

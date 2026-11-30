@@ -1,0 +1,8 @@
+{
+  "appId": "com.riak.ludo",
+  "appName": "RIAK LUDO",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#04070a"
+  }
+}

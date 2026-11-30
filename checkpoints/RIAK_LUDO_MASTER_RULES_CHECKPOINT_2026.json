@@ -1,0 +1,43 @@
+{
+  "checkpointName": "RIAK LUDO — MASTER RULES CHECKPOINT 2026",
+  "version": "1.3.0",
+  "createdAt": "2026-11-28T08:07:00-08:00",
+  "boardArchitecture": {
+    "theme": "Imperial Maze Phase 2",
+    "mainTrackCells": 104,
+    "victoryLaneStepsPerPlayer": 7,
+    "finishPosition": 111,
+    "starts": [0, 26, 52, 78],
+    "safeSquares": [0, 13, 26, 39, 52, 65, 78, 91],
+    "publicSquares": [19, 45, 71, 97]
+  },
+  "coreChecksumsSha256": {
+    "index.html": "6401105a558d71f662d3eefde7bcb295e1ba439fc274ac0cd27fe5910dc30ba9",
+    "game.js": "9b72c2c72775399040929de44c13f05039295e82e1d1ecbd183515456742dc3f",
+    "sw.js": "b3061b3e65ec096d8b9f38aa7b4216c837e48c6d7bbe6f986991a25bd046fe8e",
+    "manifest.webmanifest": "0884c8244d1b1c329742671bb1e6d74375bf490bb8a2da3a55230ccfcd03ee8a",
+    "package.json": "3f56817327d70677dbe5408dd4b1698c41ce8c2d5354a1e63fc1f73b37600413",
+    "server.js": "28bc4a4324c9ccfadfff879727b47ad313d94ddff940c95540da31a245b57ae8"
+  },
+  "audioInventoryStatus": {
+    "activeMusicTracksInLibrary": 28,
+    "sfxClipsInAssetsAudio": 8,
+    "extractedTracksInAssetsMusic": 2,
+    "aistudioDirectoryTotalFiles": 50,
+    "oldSourceFilesIntact": 28,
+    "newOnlyStagedFiles": 22,
+    "sharedFilenameInOldAndNew": "_________M4A_128K__9be63ac5.m4a",
+    "corruptAudioFiles": 0,
+    "replacementPendingExplicitSignal": true
+  },
+  "verifiedTestSuites": [
+    "tests/rules-comprehensive.cjs",
+    "tests/edge-cases.cjs",
+    "tests/strict-rules-audit.cjs",
+    "tests/post-audit-checkpoint.cjs",
+    "tests/simulation.cjs",
+    "tests/modes-and-mechanics.cjs",
+    "tests/profiles-achievements.cjs",
+    "tests/audio-integration.cjs"
+  ]
+}

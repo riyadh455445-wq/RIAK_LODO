@@ -1,0 +1,205 @@
+{
+  "backupName": "OLD_28_TRACKS_BACKUP",
+  "createdAt": "2026-11-28T16:14:29.770Z",
+  "note": "All 28 original media files preserved intact. Copy files from aistudio/ back to public/assets/aistudio/ and extracted_music/ back to assets/music/, then restore MUSIC_LIBRARY.",
+  "tracks": [
+    {
+      "id": "89299544",
+      "title": "Arabica",
+      "format": "m4a",
+      "duration": 251.38,
+      "src": "./public/assets/aistudio/Arabica_M4A_128K__89299544.m4a"
+    },
+    {
+      "id": "1f92c90d",
+      "title": "Buray - Sen Sevda Misin",
+      "format": "m4a",
+      "duration": 217.69,
+      "src": "./public/assets/aistudio/Buray_-_Sen_Sevda_M_s_n_M4A_128K__1f92c90d.m4a"
+    },
+    {
+      "id": "97024e1a",
+      "title": "Dafina Zeqiri & DYSTINCT - Dumlla Dumlla",
+      "format": "mp3",
+      "duration": 186.62,
+      "src": "./public/assets/aistudio/Dafina_Zeqiri___DYSTINCT_-_Dumlla_Dumlla_MP3_160K__97024e1a.mp3"
+    },
+    {
+      "id": "e2ece247",
+      "title": "Desole",
+      "format": "m4a",
+      "duration": 275.09,
+      "src": "./public/assets/aistudio/D_sol___Clip_officiel__M4A_128K__e2ece247.m4a"
+    },
+    {
+      "id": "5062c191",
+      "title": "Ece Seckin - Adeyyo",
+      "format": "m4a",
+      "duration": 223.98,
+      "src": "./public/assets/aistudio/Ece_Se_kin_-_Adeyyo_M4A_128K__5062c191.m4a"
+    },
+    {
+      "id": "82ba9322",
+      "title": "Te Ka Lali Shpirt",
+      "format": "m4a",
+      "duration": 184.58,
+      "src": "./public/assets/aistudio/Te_Ka_Lali_Shpirt_M4A_128K__82ba9322.m4a"
+    },
+    {
+      "id": "631f6de5",
+      "title": "Sabina Dana ft. Dafi Derti - E kam pas",
+      "format": "mp3",
+      "duration": 235.58,
+      "src": "./public/assets/aistudio/Sabina_Dana_ft._Dafi_Derti_-_E_kam_pas__Official_Video_HD__MP3_160K__631f6de5.mp3"
+    },
+    {
+      "id": "20e86735",
+      "title": "One Piece - Numbxiller Remix",
+      "format": "m4a",
+      "duration": 154.28,
+      "src": "./public/assets/aistudio/One_Piece__________-_Numbxiller_Remix_M4A_128K__20e86735.m4a"
+    },
+    {
+      "id": "ebeaf2ed",
+      "title": "Imran Khan - Satisfya",
+      "format": "m4a",
+      "duration": 370.08,
+      "src": "./public/assets/aistudio/___________________________Imran_Khan_Satisfya___Now_You_See_Me_Scene_M4A_128K__ebeaf2ed.m4a"
+    },
+    {
+      "id": "65e6f4cb",
+      "title": "BLOK3 - Sebebi Yar",
+      "format": "mp3",
+      "duration": 187.97,
+      "src": "./public/assets/aistudio/_______________________________BLOK3_-_Sebebi_Yar________________MP3_160K__65e6f4cb.mp3"
+    },
+    {
+      "id": "f0d3b056",
+      "title": "الو وي",
+      "format": "m4a",
+      "duration": 217.69,
+      "src": "./public/assets/aistudio/_______M4A_128K__f0d3b056.m4a"
+    },
+    {
+      "id": "b29f045a",
+      "title": "انت عشقك صعيب",
+      "format": "m4a",
+      "duration": 362.09,
+      "src": "./public/assets/aistudio/______________M4A_128K__b29f045a.m4a"
+    },
+    {
+      "id": "5a0591f4",
+      "title": "بيناتنا ليام",
+      "format": "m4a",
+      "duration": 197.07,
+      "src": "./public/assets/aistudio/_____________M4A_128K__5a0591f4.m4a"
+    },
+    {
+      "id": "cf9a740e",
+      "title": "Yusuf Cim - Olsun Bi Kere",
+      "format": "m4a",
+      "duration": 256.12,
+      "src": "./assets/music/Yusuf_Cim_-_Olsun_Bi_Kere.m4a",
+      "extractedFrom": "Yusuf__im_-_Olsun_Bi_Kere___Official_Video___360P__cf9a740e.mp4"
+    },
+    {
+      "id": "5579d512",
+      "title": "Va Bene (Taxi 5)",
+      "format": "m4a",
+      "duration": 315.24,
+      "src": "./public/assets/aistudio/Va_Bene__Extrait_de_la_BOF_de__Taxi_5___M4A_128K__5579d512.m4a"
+    },
+    {
+      "id": "67150401",
+      "title": "Maritta Hallani - Eli W Melki",
+      "format": "m4a",
+      "duration": 183.69,
+      "src": "./assets/music/Maritta_Hallani_-_Eli_W_Melki.m4a",
+      "extractedFrom": "Maritta_Hallani_-_Eli_W_Melki__Official_Lyric_Video___________________-___________360P__67150401.mp4"
+    },
+    {
+      "id": "73832bf7",
+      "title": "Luna",
+      "format": "m4a",
+      "duration": 225.09,
+      "src": "./public/assets/aistudio/Luna_M4A_128K__73832bf7.m4a"
+    },
+    {
+      "id": "f3d6b450",
+      "title": "Guliz Ayla - Olmazsan Olmaz",
+      "format": "m4a",
+      "duration": 172.29,
+      "src": "./public/assets/aistudio/G_liz_Ayla_-_Olmazsan_Olmaz_M4A_128K__f3d6b450.m4a"
+    },
+    {
+      "id": "486eb354",
+      "title": "Fada",
+      "format": "m4a",
+      "duration": 197.35,
+      "src": "./public/assets/aistudio/Fada_M4A_128K__486eb354.m4a"
+    },
+    {
+      "id": "2612fb64",
+      "title": "Emrah Karaduman - Cevapsiz Cinlama ft. Aleyna Tilki",
+      "format": "m4a",
+      "duration": 214.69,
+      "src": "./public/assets/aistudio/Emrah_Karaduman_-_Cevaps_z___nlama_ft._Aleyna_Tilki_M4A_128K__2612fb64.m4a"
+    },
+    {
+      "id": "cc7d552f",
+      "title": "وين رانا (البراني)",
+      "format": "m4a",
+      "duration": 228.86,
+      "src": "./public/assets/aistudio/___________________M4A_128K__cc7d552f.m4a"
+    },
+    {
+      "id": "b7a1c481",
+      "title": "واش بيبي",
+      "format": "m4a",
+      "duration": 184.78,
+      "src": "./public/assets/aistudio/_________M4A_128K__b7a1c481.m4a"
+    },
+    {
+      "id": "e654d460",
+      "title": "ما نديكش للفكانسيا",
+      "format": "m4a",
+      "duration": 222.7,
+      "src": "./public/assets/aistudio/___________________M4A_128K__e654d460.m4a"
+    },
+    {
+      "id": "2cb0efbf",
+      "title": "ليام",
+      "format": "m4a",
+      "duration": 201.46,
+      "src": "./public/assets/aistudio/_____M4A_128K__2cb0efbf.m4a"
+    },
+    {
+      "id": "79a18a71",
+      "title": "فاتو ليام",
+      "format": "m4a",
+      "duration": 371.29,
+      "src": "./public/assets/aistudio/__________M4A_128K__79a18a71.m4a"
+    },
+    {
+      "id": "9be63ac5",
+      "title": "شامبيوني",
+      "format": "m4a",
+      "duration": 246.58,
+      "src": "./public/assets/aistudio/_________M4A_128K__9be63ac5.m4a"
+    },
+    {
+      "id": "3c968693",
+      "title": "Ayaz Erdogan - Hep Mi Ben",
+      "format": "m4a",
+      "duration": 223.42,
+      "src": "./public/assets/aistudio/___________-____________________2026___Ayaz_Erdo_an_-_Hep_Mi_Ben_M4A_128K__3c968693.m4a"
+    },
+    {
+      "id": "79f0b300",
+      "title": "خطية",
+      "format": "m4a",
+      "duration": 207.54,
+      "src": "./public/assets/aistudio/_____M4A_128K__79f0b300.m4a"
+    }
+  ]
+}
