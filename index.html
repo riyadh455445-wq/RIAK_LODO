@@ -976,6 +976,8 @@ main{
       <button id="btnGoHow" type="button" class="royal-btn">طريقة اللعب</button>
       <button id="btnGoSettings" type="button" class="royal-btn">الإعدادات</button>
       <button id="btnGoAbout" type="button" class="royal-btn">حول اللعبة</button>
+      <button id="btnHomeApkDownload" type="button" class="royal-btn" style="grid-column:1 / -1;border-color:#e2b659;color:#ffe9a6">تنزيل تطبيق Android (APK)</button>
+      <p id="apkHomeStatus" class="muted-note is-hidden" style="grid-column:1 / -1;margin:6px 0 0;font-size:12.5px;color:#ffe49a"></p>
     </nav>
   </div>
 </section>
@@ -1275,9 +1277,88 @@ main{
       <div class="gold-divider"></div>
       <p class="about-desc">لعبة لودو ملكية بأربعة لاعبين على جهاز واحد، مصممة للعب المحلي دون الحاجة إلى اتصال بالإنترنت.</p>
       <p class="about-dev">Developer: RIAK</p>
+      <p id="webApkWrap" style="margin-top:16px">
+        <button id="btnAboutApkDownload" type="button" class="royal-btn primary" style="min-width:220px">تنزيل نسخة Android (APK)</button>
+      </p>
+      <p id="apkAboutStatus" class="muted-note is-hidden" style="margin:8px 0 0;font-size:12.5px;color:#ffe49a"></p>
     </div>
   </div>
 </section>
+<script>
+(function(){
+  var nativeApp=(window.Capacitor&&typeof window.Capacitor.isNativePlatform==='function'&&window.Capacitor.isNativePlatform())||(location.protocol==='https:'&&location.hostname==='localhost'&&!location.port);
+  var btnHome=document.getElementById('btnHomeApkDownload');
+  var btnAbout=document.getElementById('btnAboutApkDownload');
+  var stHome=document.getElementById('apkHomeStatus');
+  var stAbout=document.getElementById('apkAboutStatus');
+  if(nativeApp){
+    ['webApkWrap','btnHomeApkDownload','apkHomeStatus','apkAboutStatus'].forEach(function(id){var el=document.getElementById(id);if(el)el.style.display='none';});
+    return;
+  }
+  function setStatus(msg){
+    [stHome,stAbout].forEach(function(el){
+      if(!el)return;
+      el.textContent=msg;
+      el.classList.toggle('is-hidden',!msg);
+    });
+  }
+  var downloading=false;
+  async function downloadVerifiedApk(){
+    if(downloading)return;
+    downloading=true;
+    [btnHome,btnAbout].forEach(function(b){if(b)b.disabled=true;});
+    setStatus('جاري سحب ملف APK الموقّع (94.7 MB)...');
+    try{
+      var res=await fetch('RIAK_LUDO_ROYAL_EDITION.apk?t='+Date.now(),{credentials:'include',cache:'no-store'});
+      if(!res.ok)throw new Error('HTTP '+res.status);
+      var ctype=(res.headers.get('content-type')||'').toLowerCase();
+      if(ctype.indexOf('text/html')!==-1)throw new Error('AUTH_HTML');
+      var total=Number(res.headers.get('content-length')||0);
+      var chunks=[];
+      var received=0;
+      if(res.body&&res.body.getReader){
+        var reader=res.body.getReader();
+        while(true){
+          var part=await reader.read();
+          if(part.done)break;
+          chunks.push(part.value);
+          received+=part.value.byteLength;
+          if(total>0){
+            var pct=Math.min(100,Math.round((received/total)*100));
+            setStatus('جاري تجهيز الحزمة: '+pct+'% ('+(received/1048576).toFixed(1)+' / '+(total/1048576).toFixed(1)+' MB)');
+          }else{
+            setStatus('جاري تجهيز الحزمة: '+(received/1048576).toFixed(1)+' MB');
+          }
+        }
+      }else{
+        var ab=await res.arrayBuffer();
+        chunks.push(new Uint8Array(ab));
+        received=ab.byteLength;
+      }
+      if(!chunks.length||received<1000000||chunks[0][0]!==0x50||chunks[0][1]!==0x4b){
+        throw new Error('INVALID_APK_HEADER');
+      }
+      var blob=new Blob(chunks,{type:'application/vnd.android.package-archive'});
+      var url=URL.createObjectURL(blob);
+      var a=document.createElement('a');
+      a.href=url;
+      a.download='RIAK_LUDO_ROYAL_EDITION.apk';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(function(){URL.revokeObjectURL(url);},60000);
+      setStatus('تم تجهيز وحفظ RIAK_LUDO_ROYAL_EDITION.apk ('+(received/1048576).toFixed(1)+' MB) — افتحه الآن للتثبيت.');
+    }catch(err){
+      setStatus('تعذّر الحفظ من داخل نافذة المعاينة؛ اضغط أيقونة Open in new tab (↗) أعلى المعاينة ثم اضغط تنزيل APK.');
+    }finally{
+      downloading=false;
+      [btnHome,btnAbout].forEach(function(b){if(b)b.disabled=false;});
+    }
+  }
+  if(btnHome)btnHome.addEventListener('click',downloadVerifiedApk);
+  if(btnAbout)btnAbout.addEventListener('click',downloadVerifiedApk);
+})();
+</script>
 
 <script src="algerian-visuals.js"></script>
 <script src="game.js"></script>

@@ -1,4 +1,4 @@
-const C = 'riak-ludo-v18-video-dice';
+const C = 'riak-ludo-v20-apk-blob';
 const SHELL_ASSETS = [
   './',
   './index.html',
@@ -40,6 +40,11 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+
+  // Never intercept or cache large Android APK binary downloads or download pages
+  if (url.pathname.endsWith('.apk') || url.pathname === '/apk' || url.pathname === '/download' || url.pathname === '/download/apk') {
+    return;
+  }
 
   if (url.pathname.includes('/assets/')) {
     if (req.headers.has('range')) {

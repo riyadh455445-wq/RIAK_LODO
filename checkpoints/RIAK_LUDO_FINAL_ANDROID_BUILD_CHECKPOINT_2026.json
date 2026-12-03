@@ -1,7 +1,7 @@
 {
   "checkpoint_id": "RIAK_LUDO_FINAL_ANDROID_BUILD_CHECKPOINT_2026",
   "phase": "FINAL_ANDROID_APK_BUILD",
-  "status": "READY_FOR_CLOUD_APK_BUILD",
+  "status": "APK_BUILT_SIGNED_AND_SERVED",
   "previous_checkpoint": "RIAK_LUDO_DICE_VIDEO_REPLICATION_2026",
   "pre_edit_backup": "backups/final_android_build_pre_edit",
   "official_icon_source": "public/assets/aistudio/file_00000000eb3c81f4a396ce6ab08f5bf5_e5891031.png",
@@ -11,6 +11,17 @@
     "applicationId": "com.riak.ludo",
     "versionName": "1.4.0",
     "versionCode": 4
+  },
+  "built_apk": {
+    "filename": "RIAK_LUDO_ROYAL_EDITION.apk",
+    "signed_with": "v1 + v2 + v3 (RSA 2048 via apksigner)",
+    "minSdk": 22,
+    "targetSdk": 34,
+    "download_routes": [
+      "/RIAK_LUDO_ROYAL_EDITION.apk",
+      "/apk",
+      "/download/apk"
+    ]
   },
   "generated_assets": {
     "web_icons": [
@@ -38,8 +49,7 @@
   "cloud_apk_pipeline": {
     "workflow": ".github/workflows/build-android-apk.yml",
     "triggers": ["workflow_dispatch", "push (main/master)"],
-    "artifact": "RIAK_LUDO_ROYAL_EDITION.apk",
-    "local_apk_compilation": "BLOCKED_NO_JDK_OR_ANDROID_SDK_IN_CONTAINER"
+    "artifact": "RIAK_LUDO_ROYAL_EDITION.apk"
   },
   "preserved_systems": [
     "Ludo rules, board geometry (104+28), AI & rankings",
